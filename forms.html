@@ -1585,7 +1585,7 @@ const INTAKE_SCHEMA = [{"group": "g1", "fields": [{"key": "surname", "span": 1, 
               <tr>
                 <th>Preferred Advisory Prof.<br>(희망 지도교수 · 二选一)</th>
                 <td colspan="3">
-                  <select class="ltr-field" data-select-field="hyuAdvisor" style="font-weight:700;color:var(--hyu-blue)">
+                  <select dir="ltr" class="ltr-field" data-select-field="hyuAdvisor" style="font-weight:700;color:var(--hyu-blue)">
                     <option value="#1a Prof. Jin-Wu Nam (남진우 · BIG Lab — Department of Life Science)" ${f.hyuAdvisor.indexOf("#1a") >= 0 ? "selected" : ""}>#1a Prof. Jin-Wu Nam (남진우 교수 · BIG Lab — Primary Jan 6)</option>
                     <option value="#1b Prof. Jaewon Cho (조재원 · Department of Life Science — Backup)" ${f.hyuAdvisor.indexOf("#1b") >= 0 ? "selected" : ""}>#1b Prof. Jaewon Cho (조재원 교수 — Conditional Jan 20 +14d Gate)</option>
                   </select>
@@ -1793,7 +1793,7 @@ const INTAKE_SCHEMA = [{"group": "g1", "fields": [{"key": "surname", "span": 1, 
               <tr>
                 <th>Target Major Code<br>(Confirm in Feb Zoom!)</th>
                 <td colspan="3">
-                  <select class="ltr-field" data-select-field="yuMajorChoice" style="font-weight:700;color:var(--yu-navy)">
+                  <select dir="ltr" class="ltr-field" data-select-field="yuMajorChoice" style="font-weight:700;color:var(--yu-navy)">
                     <option value="Department of Medical Sciences (의과학과 · BK21 Project)" ${f.yuMajorChoice.indexOf("Medical Sciences") >= 0 ? "selected" : ""}>Department of Medical Sciences (의과학과 · BK21 Project — Mandatory IELTS ≥ 6.0 · Cap ≤5p Portfolio)</option>
                     <option value="Department of Medicine (의학과 · Confirm Sub-Major Code w/ PI)" ${f.yuMajorChoice.indexOf("Medicine") >= 0 ? "selected" : ""}>Department of Medicine (의학과 · Sub-Major Confirmed w/ #3 Prof. Yoon — IELTS ≥ 5.5)</option>
                   </select>
@@ -2119,7 +2119,7 @@ const INTAKE_SCHEMA = [{"group": "g1", "fields": [{"key": "surname", "span": 1, 
               <tr>
                 <th>Target Department</th>
                 <td colspan="3">
-                  <select class="ltr-field" data-select-field="cauMajorChoice" style="font-weight:700;color:var(--cau-blue)">
+                  <select dir="ltr" class="ltr-field" data-select-field="cauMajorChoice" style="font-weight:700;color:var(--cau-blue)">
                     <option value="Department of Pharmacy (약학과 · College of Pharmacy)" ${f.cauMajorChoice.indexOf("Pharmacy") >= 0 ? "selected" : ""}>Department of Pharmacy (약학과 · Medicinal Chemistry — #4 Prof. Yoonji Lee)</option>
                     <option value="Department of Global Innovative Drugs (글로벌혁신신약학과)" ${f.cauMajorChoice.indexOf("Innovative") >= 0 ? "selected" : ""}>Department of Global Innovative Drugs (글로벌혁신신약학과 — Confirm Code w/ PI)</option>
                   </select>
@@ -2322,8 +2322,8 @@ const INTAKE_SCHEMA = [{"group": "g1", "fields": [{"key": "surname", "span": 1, 
             <strong style="color:var(--cau-blue);font-size:13.4px">📊 Mandatory 2-Year Percentile Box:</strong>
             <div style="margin-top:8px;font-size:13px;line-height:1.8">
               "In overall academic standing, the applicant ranks in the<br>
-              <strong>Top</strong> <input type="text" class="ltr-field" data-inline-field="cauRankPct" value="${escAttr(f.cauRankPct)}" style="width:66px;display:inline-block;padding:3px 6px;font-weight:800;text-align:center !important" /> <strong>%</strong>
-              among <input type="text" class="ltr-field" data-inline-field="cauCohortSize" value="${escAttr(f.cauCohortSize)}" style="width:60px;display:inline-block;padding:3px 6px;font-weight:800;text-align:center !important" /> students taught by me in the past 2 years."
+              <strong>Top</strong> <input type="text" dir="ltr" class="ltr-field" data-inline-field="cauRankPct" value="${escAttr(f.cauRankPct)}" style="width:66px;display:inline-block;padding:3px 6px;font-weight:800;text-align:center !important" /> <strong>%</strong>
+              among <input type="text" dir="ltr" class="ltr-field" data-inline-field="cauCohortSize" value="${escAttr(f.cauCohortSize)}" style="width:60px;display:inline-block;padding:3px 6px;font-weight:800;text-align:center !important" /> students taught by me in the past 2 years."
             </div>
             <div style="font-size:11.3px;color:var(--paper-sub);margin-top:5px">
               * Reference: Official cohort rank is 4 / 32 (Top 12.5%), and 20/20 (#1 top score) in recommender's course!
@@ -2603,7 +2603,7 @@ const INTAKE_SCHEMA = [{"group": "g1", "fields": [{"key": "surname", "span": 1, 
       <div class="print-ctrl-bar" id="print-ctrl-bar">
         <div style="font-weight:700;font-size:13.5px">${escHtml(t(I18N.printBarTitle))}</div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
-          <select id="select-print-scope" class="ltr-field" style="width:auto;background:#1E293B;color:#FFFFFF;border-color:#475569;font-weight:700">
+          <select id="select-print-scope" dir="ltr" class="ltr-field" style="width:auto;background:#1E293B;color:#FFFFFF;border-color:#475569;font-weight:700">
             <option value="all" ${state.printScope === "all" ? "selected" : ""}>${escHtml(t(I18N.printScopeAll))}</option>
             <option value="ku_release" ${state.printScope === "ku_release" ? "selected" : ""}>${escHtml(t(I18N.printScopeKuRelease))}</option>
             <option value="yu_confirm" ${state.printScope === "yu_confirm" ? "selected" : ""}>${escHtml(t(I18N.printScopeYuConfirm))}</option>
